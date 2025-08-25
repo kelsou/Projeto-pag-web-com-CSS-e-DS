@@ -14,7 +14,7 @@ button {
 }
 
 .banner {
-  background-image: url('/assets/imagens/Ds1.jpg');
+  background-image: url('../imagens/Ds1.jpg');
   background-repeat: no-repeat;
   background-size: 100%;
   text-align: left;
@@ -67,12 +67,11 @@ h2 {
 
 #transform-world {
   height: 400px;
-  background-image: url('/assets/imagens/ds1234.png');
+  background-image: url('../imagens/ds1234.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
   margin: 0;
-
 }
 
 
@@ -126,4 +125,5 @@ footer {
 
 footer p{
    font-weight: 200;
+
 }
