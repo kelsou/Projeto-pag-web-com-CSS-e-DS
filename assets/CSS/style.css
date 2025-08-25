@@ -1,0 +1,129 @@
+
+.banner-content p{
+  padding: 5px;
+  padding-bottom: 10px;
+}
+
+button {
+  text-transform: uppercase;
+  font-style: bold;
+  background-color: rgb(211, 225, 238);
+  border: 1px solid black;
+  border-radius: 10px;
+  
+}
+
+.banner {
+  background-image: url('/assets/imagens/Ds1.jpg');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  text-align: left;
+  color: aliceblue;
+  border-bottom: 2px solid lightgrey;
+  padding-bottom: 20px;
+  padding-left: 8px;
+  background-size: cover;
+  padding: 10px;
+}
+
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+#course-content {
+  text-align: center;
+  margin-top: 25px;
+  
+}
+
+.module {
+  border: 3px solid rgb(0, 195, 255);
+  margin: 0 auto 6px;
+  border-radius: 10px;
+  padding: 4px;
+  margin-top: 10px;
+  width: 500px;
+   font-weight: 900;
+}
+
+section {
+  margin: 100px auto;
+}
+
+
+h2 {
+  font-size: 2em;
+}
+
+#course-content p {
+  font-size: large;
+  font-style: italic;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+
+#transform-world {
+  height: 400px;
+  background-image: url('/assets/imagens/ds1234.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+
+}
+
+
+#professional-challenges img {
+  width: 100%;
+  background-attachment: fixed;
+  
+
+}
+
+#professional-challenges h2 {
+  font-weight: 900;
+  text-shadow: 5px 8px rgb(35, 37, 148);
+  padding-bottom: 25px;  
+  text-align: center;
+  border: 3px solid rgb(0, 195, 255);
+  margin-bottom: 15px;
+  margin: 30px auto;
+  width: 900px;
+  border-radius: 10px;
+
+}
+
+
+
+body {
+  background-color: #1a212b;
+  color: aliceblue;
+}
+
+#transform-world p {
+  font-weight: 900;
+  font-size: 2rem;
+  width: 300px;
+  padding: 70px;
+  text-shadow: 5px 8px rgb(35, 37, 148);
+}
+
+#professional-challenges {
+  margin: 15px;
+}
+
+footer {
+  text-align: center ;
+  margin-bottom: 10px;
+}
+
+.finalizar {
+  font-weight: 1000;
+}
+
+footer p{
+   font-weight: 200;
+}
